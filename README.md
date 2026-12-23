@@ -67,30 +67,7 @@ Every classifier has its **own notebook** (`01`–`07`). Each one is self-contai
 | `08_Model_Comparison` | Ranks the seven models by Macro F1 and picks the winner |
 | `09_Final_Tuning_and_Evaluation` | GridSearchCV (GroupKFold) on the winner, final test evaluation, saves the GUI model |
 
-Steps:
-1. Open the notebooks in Google Colab or Jupyter.
-2. Run `01`–`07` in any order (`00` is optional but documents cleaning/EDA).
-3. Run `08`, then `09`.
-4. In Colab, upload the HUPA-UCM ZIP when prompted and download the generated artifacts at the end. Locally, place the ZIP in `data/` (or set the `HUPA_DIR` environment variable).
-
 > All ten notebooks in this package were executed on the real HUPA-UCM dataset (Python 3.12, scikit-learn 1.9.1, imbalanced-learn 0.14.2) and are saved **with their outputs**. The tables below and the files in `results/` and `models/` were produced by these runs.
-
-## Run the GUI locally
-
-Use Python 3.11 or newer.
-
-```bash
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
-
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-The browser will open the Streamlit interface. The GUI accepts historical-record features and returns an experimental class plus model class scores. It does not return an insulin quantity or dosing recommendation.
 
 ## Dataset and target
 
@@ -137,9 +114,6 @@ Accuracy is high mainly because the `None` class dominates. Low and Medium recal
 
 The notebooks use fixed random seeds and the same participant split (`GroupShuffleSplit`, `random_state=42`), so the thresholds (2.333333 and 5.6), class counts and the selected model are reproducible. Small metric differences can still occur across scikit-learn / imbalanced-learn versions. For example, an earlier Google Colab run gave a Decision Tree baseline Macro F1 of 0.3214 (this package: 0.3197) and a final test Macro F1 of 0.3360 (this package: 0.3355); the model ranking and the best hyperparameters were identical. `requirements.txt` pins the library versions used for the saved model and outputs.
 
-## GitHub teamwork
-
-Every member must make their own genuine commits using their own GitHub account. Do not create commits on behalf of other members. See `GITHUB_TEAMWORK.md` and complete `CONTRIBUTIONS_TEMPLATE.csv`.
 
 ## Limitations
 
