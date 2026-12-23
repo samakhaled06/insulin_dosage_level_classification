@@ -1,0 +1,16 @@
+Best model: Decision Tree
+Best parameters: {'model__max_depth': None, 'model__min_samples_leaf': 5}
+
+   Best Model  Accuracy  Macro Precision  Macro Recall  Macro F1  ROC-AUC (OvR Macro)
+Decision Tree   0.97396         0.359681      0.339576  0.335495             0.582479
+
+              precision    recall  f1-score   support
+
+        None       0.99      0.98      0.99    176995
+         Low       0.03      0.05      0.04       680
+      Medium       0.01      0.10      0.02       281
+        High       0.40      0.23      0.29      1076
+
+    accuracy                           0.97    179032
+   macro avg       0.36      0.34      0.34    179032
+weighted avg       0.98      0.97      0.98    179032

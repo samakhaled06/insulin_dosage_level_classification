@@ -1,0 +1,8 @@
+Audit item,Count,Treatment
+Exact duplicate rows,0,No exact duplicate rows found; no rows removed for duplication.
+glucose,6897,IQR-flagged values reviewed and retained; extreme readings may be genuine observations.
+calories,46724,IQR-flagged values reviewed and retained; activity/calorie patterns are highly skewed.
+heart_rate,6394,IQR-flagged values reviewed and retained; values may reflect real activity.
+steps,60386,"IQR-flagged values reviewed and retained; zero-heavy, skewed activity feature."
+basal_rate,672,IQR-flagged values reviewed and retained; possible legitimate delivery variation.
+carb_input,2642,"IQR-flagged values reviewed and retained; zero-heavy, skewed feature."
